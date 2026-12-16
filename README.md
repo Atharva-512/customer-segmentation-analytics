@@ -1,325 +1,167 @@
-::: {align="center"}
-# CUSTOMER SEGMENTATION
 
-### Customer Behaviour • Value Analysis • Marketing Intelligence
+<div align="center">
 
-**Understand customer patterns. Discover meaningful segments. Turn
-analysis into smarter decisions.**
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:075985,50:0369a1,100:0c4a6e&height=190&section=header&text=CUSTOMER%20SEGMENTATION&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Customer%20Analytics%20%7C%20RFM%20%7C%20Marketing%20Intelligence&descSize=15&descAlignY=65" width="100%" alt="Customer Segmentation banner"/>
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Project-Customer%20Analytics-243B53?style=for-the-badge">`{=html}
-`<img src="https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/SQL-Data%20Querying-4479A1?style=for-the-badge&logo=mysql&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/Machine%20Learning-Clustering-7B61A8?style=for-the-badge">`{=html}
-```{=html}
-</p>
-```
-:::
+<br/>
 
-------------------------------------------------------------------------
-
-## 01 / The business problem
+[![Python](https://img.shields.io/badge/Python-0284C7?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-0369A1?style=for-the-badge&logo=mysql&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
+[![Customer Analytics](https://img.shields.io/badge/Customer%20Analytics-075985?style=for-the-badge)](#)
+[![Machine Learning](https://img.shields.io/badge/Segmentation-4C1D95?style=for-the-badge)](#)
 
-Not all customers behave alike. Some purchase frequently, some spend
-more per order, and others have not returned for a long time. Treating
-every customer as one audience can hide these differences and make
-marketing activity less focused.
+<br/>
 
-**Customer Segmentation** is an analytics project designed to examine
-customer purchasing behaviour, identify groups with similar
-characteristics, and translate those patterns into practical business
-insights.
+[![Repository](https://img.shields.io/badge/View%20Repository-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atharva-512/customer-segmentation-analytics)
 
-The objective is to move from a single view of the customer base to a
-more structured understanding of customer behaviour and value.
+</div>
 
-> **The central question:** Which customer groups exist in the data, how
-> do they differ, and what could a business do differently for each
-> group?
+<br/>
 
-## 02 / What this project explores
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:075985,100:0c4a6e&height=3&section=header" width="100%"/>
 
-  -----------------------------------------------------------------------
-  Analytical area                     Business question
-  ----------------------------------- -----------------------------------
-  Customer behaviour                  How do customers differ in their
-                                      purchasing activity?
+## 👥 Customer Segmentation & Marketing Analytics
 
-  Recency & frequency                 Who is active, frequent, or
-                                      becoming inactive?
+<table width="100%">
+<tr>
+<td style="background-color:#0c4a6e; padding:24px; border-radius:12px; border-left:5px solid #7DD3FC;">
 
-  Monetary contribution               Which customers contribute more
-                                      purchase value?
+**Problem →** Businesses often analyse customers as one broad audience, overlooking differences in purchase recency, frequency, spending behaviour, and overall value.
 
-  Customer value                      How can customer value be compared
-                                      across the base?
+**Built →** A customer analytics workflow focused on exploring purchasing behaviour, developing customer-level metrics, and identifying behaviourally similar customer groups through segmentation.
 
-  Segmentation                        Which customers show similar
-                                      behavioural patterns?
+**Business Value →** Converts customer-level data into interpretable segments that can inform targeted marketing, customer retention, loyalty initiatives, and value-based prioritisation.
 
-  Marketing interpretation            What engagement or retention
-                                      actions may suit each group?
-  -----------------------------------------------------------------------
+**Analytical Approach →** Customer behaviour analysis · RFM (Recency, Frequency, Monetary) profiling · Customer value / CLV analysis · Clustering and segment interpretation · Business-focused recommendations.
 
-## 03 / Analytical approach
+<br/>
 
-### Customer behaviour and RFM
+`Python` `SQL` `Pandas` `Customer Analytics` `RFM Analysis` `Clustering` `CLV` `Data Visualisation`
 
-RFM is a common framework for summarising customer purchasing behaviour:
+<br/>
 
--   **Recency** --- how recently a customer made a purchase.
--   **Frequency** --- how often a customer purchased during the analysis
-    period.
--   **Monetary** --- how much a customer spent during the analysis
-    period.
+[![Explore Project](https://img.shields.io/badge/Explore%20Project-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atharva-512/customer-segmentation-analytics)
 
-These measures can help distinguish recent and engaged customers from
-infrequent or inactive customers, and highlight customers with higher
-monetary contribution.
+</td>
+</tr>
+</table>
 
-### Customer segmentation
+<br/>
 
-Clustering can be used to group customers based on selected behavioural
-features. The resulting groups are then profiled to understand how they
-differ.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:075985,100:0c4a6e&height=3&section=header" width="100%"/>
 
-The final algorithm, feature set, preprocessing steps, cluster count,
-and segment names should be documented from the actual project
-implementation. They are intentionally left editable below rather than
-assumed.
+## 🧭 Analytical Framework
 
-  Model detail              Project value
-  ------------------------- --------------------------------------
-  Segmentation method       `[Add algorithm used, e.g. K-Means]`
-  Features used             `[Add actual model features]`
-  Scaling / preprocessing   `[Add actual preprocessing]`
-  Number of segments        `[Add final cluster count]`
-  Evaluation approach       `[Add method or metric, if used]`
+<div align="center">
 
-## 04 / Key findings
+| **01 · Understand** | **02 · Measure** | **03 · Segment** | **04 · Activate** |
+|:---:|:---:|:---:|:---:|
+| Customer behaviour & data exploration | RFM and customer value metrics | Behaviour-based customer groups | Marketing and retention insights |
 
-Use this section to present the strongest results from the analysis.
-Replace the prompts below with findings supported by your actual
-notebook or dashboard.
+</div>
 
--   **Segment profile:**
-    `[Describe the most distinctive customer group.]`
--   **Customer value:**
-    `[State what the analysis shows about customer spending or value.]`
--   **Purchase behaviour:**
-    `[Describe a meaningful recency or frequency pattern.]`
--   **Business implication:**
-    `[Explain what decision the finding could support.]`
+<br/>
 
-### Segment summary
+<table width="100%">
+<tr>
+<td width="33%" valign="top" style="background-color:#075985; padding:18px; border-radius:10px;">
 
-  --------------------------------------------------------------------------------
-  Segment                 Behavioural profile              Potential business
-                                                           response
-  ----------------------- -------------------------------- -----------------------
-  `[Segment 1]`           `[Evidence-based description]`   `[Relevant action]`
+**🕒 Recency**
 
-  `[Segment 2]`           `[Evidence-based description]`   `[Relevant action]`
+How recently did the customer make a purchase?
 
-  `[Segment 3]`           `[Evidence-based description]`   `[Relevant action]`
+</td>
+<td width="33%" valign="top" style="background-color:#0c4a6e; padding:18px; border-radius:10px;">
 
-  `[Add if applicable]`   `[Evidence-based description]`   `[Relevant action]`
-  --------------------------------------------------------------------------------
+**🔁 Frequency**
 
-*Do not retain generic segment labels or recommendations unless they
-match the actual analysis.*
+How often does the customer purchase?
 
-## 05 / Dashboard & visual exploration
+</td>
+<td width="33%" valign="top" style="background-color:#075985; padding:18px; border-radius:10px;">
 
-Use this section to showcase the actual charts or dashboard produced by
-the project. Add screenshots to the repository and update the image
-paths below.
+**💰 Monetary**
 
-::: {align="center"}
-### Customer segmentation overview
+How much does the customer spend?
 
-![Customer segmentation
-dashboard](docs/images/customer-segmentation-dashboard.png)
+</td>
+</tr>
+</table>
 
-*Replace this image path with the actual dashboard screenshot.*
-:::
+<br/>
 
-### Supporting analysis
+## ⚙️ Core Concepts
 
-  -----------------------------------------------------------------------
-  Visual                              What it should communicate
-  ----------------------------------- -----------------------------------
-  Customer distribution               How customers are distributed
-                                      across segments
+| Area | Analytical purpose |
+|:---|:---|
+| **RFM Analysis** | Profile customers using recency, frequency, and monetary behaviour. |
+| **Customer Segmentation** | Group customers with similar observed purchasing patterns. |
+| **Customer Value / CLV** | Examine customer contribution and value over the defined analysis period. |
+| **Segment Profiling** | Interpret the characteristics that distinguish each customer group. |
+| **Business Recommendations** | Translate analytical patterns into potential marketing and retention actions. |
 
-  RFM comparison                      How recency, frequency, and
-                                      monetary measures vary
+<br/>
 
-  Segment value comparison            Differences in customer value
-                                      across groups
+## 💡 Business Applications
 
-  Behavioural profile                 Distinguishing characteristics of
-                                      each segment
-  -----------------------------------------------------------------------
+<table width="100%">
+<tr>
+<td style="background-color:#0c4a6e; padding:20px; border-radius:12px; border-left:5px solid #7DD3FC;">
 
-*Keep only the visualisations that exist in the project.*
+- 🎯 **Targeted Marketing** — tailor campaigns to customer behaviour and value.
+- 🔄 **Customer Retention** — identify groups that may benefit from re-engagement.
+- 💎 **Value-Based Prioritisation** — understand differences in customer contribution.
+- 🤝 **Loyalty & Engagement** — shape relevant initiatives for distinct customer groups.
+- 📊 **Data-Driven Decisions** — use segment profiles to support marketing planning.
 
-## 06 / Tools & technologies
+</td>
+</tr>
+</table>
 
-Update this table to reflect the tools actually used in the repository.
+<br/>
 
-  -------------------------------------------------------------------------------------------
-  Area                                Technology
-  ----------------------------------- -------------------------------------------------------
-  Programming                         `[Python / other]`
+## 🧰 Technical Toolbox
 
-  Data manipulation                   `[Pandas / NumPy / other]`
+<div align="center">
 
-  Data querying                       `[SQL / database, if used]`
+| **Category** | **Tools / Concepts** |
+|:---|:---|
+| **Programming & Querying** | `Python` · `SQL` |
+| **Data Analysis** | `Pandas` · `NumPy` · `Exploratory Data Analysis` |
+| **Customer Analytics** | `RFM` · `Customer Value` · `CLV` |
+| **Machine Learning** | `Clustering` · `Customer Segmentation` |
+| **Visualisation** | `Add the actual BI / visualisation tools used` |
 
-  Machine learning                    `[Scikit-learn / algorithm, if used]`
+</div>
 
-  Visualisation                       `[Tableau / Power BI / Matplotlib / Seaborn / other]`
+<br/>
 
-  Development environment             `[Jupyter Notebook / IDE / other]`
-  -------------------------------------------------------------------------------------------
+## 📌 Project Focus
 
-## 07 / Project workflow
+<div align="center">
 
-``` mermaid
-flowchart LR
-    A["Customer / transaction data"] --> B["Data understanding"]
-    B --> C["Cleaning & preparation"]
-    C --> D["Exploratory analysis"]
-    D --> E["Customer-level metrics"]
-    E --> F["Segmentation"]
-    F --> G["Segment profiling"]
-    G --> H["Business interpretation"]
-    H --> I["Visual communication"]
-```
+<img src="https://img.shields.io/badge/Customer%20Behaviour-075985?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Value%20Analysis-0369A1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Segmentation-4C1D95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Marketing%20Insights-0C4A6E?style=for-the-badge" />
 
-This is the conceptual workflow. Adjust the stages to match the order
-and methods used in the completed project.
+</div>
 
-## 08 / Business applications
+<br/>
 
-Customer segmentation can support decisions such as:
+## 👨‍💻 Author
 
--   **Targeted campaigns:** tailor messaging to different customer
-    behaviours.
--   **Retention planning:** identify groups that may need re-engagement.
--   **Customer prioritisation:** understand which groups contribute more
-    value.
--   **Loyalty initiatives:** design engagement programmes around
-    purchasing patterns.
--   **Marketing measurement:** compare campaign response across customer
-    groups.
-
-These are potential applications of segmentation. They should not be
-presented as measured project outcomes unless the project evaluates
-them.
-
-## 09 / Reproduce the analysis
-
-> Update the repository URL, file names, and commands below to match the
-> actual project before publishing.
-
-### Prerequisites
-
--   Python `[version used]`
--   Jupyter Notebook or the environment used by the project
--   `[Database / BI tool, if required]`
-
-### Clone the repository
-
-``` bash
-git clone [YOUR_REPOSITORY_URL]
-cd [YOUR_REPOSITORY_FOLDER]
-```
-
-### Set up the environment
-
-``` bash
-python -m venv .venv
-```
-
-**macOS / Linux**
-
-``` bash
-source .venv/bin/activate
-```
-
-**Windows**
-
-``` bash
-.venv\Scripts\activate
-```
-
-### Install dependencies
-
-If a `requirements.txt` file is included:
-
-``` bash
-pip install -r requirements.txt
-```
-
-### Run the analysis
-
-``` bash
-jupyter notebook
-```
-
-Open the project's main analysis notebook and follow its execution
-order. If the project uses a different entry point, replace this command
-with the correct instructions.
-
-## 10 / Repository structure
-
-Replace this example with the actual folder and file names from the
-project.
-
-``` text
-customer-segmentation/
-├── data/
-├── notebooks/
-├── sql/
-├── dashboards/
-├── images/
-├── requirements.txt
-└── README.md
-```
-
-## 11 / Assumptions & limitations
-
--   Segment quality depends on the selected features, data preparation,
-    scaling, and modelling choices.
--   Clusters describe patterns in the observed dataset; they do not
-    establish why customers behave in a particular way.
--   Customer value estimates depend on the formula, assumptions, and
-    observation period used.
--   Results from a historical dataset may not predict future customer
-    behaviour.
--   Marketing actions suggested by segment profiles require validation
-    through real campaign outcomes.
-
-Add any dataset-specific limitations, missing-value decisions,
-exclusions, or modelling constraints from the actual project.
-
-------------------------------------------------------------------------
-
-## About the author
+<div align="center">
 
 **Atharva Korwar**
 
-Computer Engineering graduate interested in data analytics, data
-engineering, and Generative AI applications.
+Data Analytics · Data Engineering · Applied Generative AI
 
-[GitHub](https://github.com/Atharva-512) ·
-[LinkedIn](https://www.linkedin.com/in/atharvakorwar51237/)
+[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atharva-512)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atharvakorwar51237)
 
-::: {align="center"}
-**Understand the customer. Find the pattern. Make the next decision
-count.**
-:::
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:0369a1,100:0c4a6e&height=110&section=footer" width="100%"/>
+
+</div>
